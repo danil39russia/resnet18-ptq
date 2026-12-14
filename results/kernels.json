@@ -1,0 +1,46 @@
+{
+  "fp32": {
+    "Conv": 20,
+    "MaxPool": 1,
+    "GlobalAveragePool": 1,
+    "ReorderOutput": 1,
+    "Flatten": 1,
+    "Gemm": 1
+  },
+  "channel": {
+    "QuantizeLinear": 1,
+    "Transpose": 2,
+    "QLinearConv": 20,
+    "NhwcMaxPool": 1,
+    "QLinearAdd": 8,
+    "QLinearGlobalAveragePool": 1,
+    "Flatten": 1,
+    "QGemm": 1,
+    "DequantizeLinear": 1
+  },
+  "tensor": {
+    "QuantizeLinear": 1,
+    "Transpose": 2,
+    "QLinearConv": 20,
+    "NhwcMaxPool": 1,
+    "QLinearAdd": 8,
+    "QLinearGlobalAveragePool": 1,
+    "Flatten": 1,
+    "QGemm": 1,
+    "DequantizeLinear": 1
+  },
+  "signed": {
+    "QuantizeLinear": 21,
+    "Transpose": 18,
+    "QLinearConv": 9,
+    "DequantizeLinear": 51,
+    "ReorderInput": 1,
+    "MaxPool": 1,
+    "ReorderOutput": 1,
+    "Conv": 11,
+    "Add": 8,
+    "QLinearGlobalAveragePool": 1,
+    "Flatten": 1,
+    "QGemm": 1
+  }
+}

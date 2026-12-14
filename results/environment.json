@@ -1,0 +1,16 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "cores": 16,
+  "ram_bytes": 66155479040,
+  "python": "3.12.10",
+  "versions": {
+    "numpy": "2.2.6",
+    "onnx": "1.17.0",
+    "onnxruntime": "1.20.1",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "Pillow": "11.3.0",
+    "psutil": "7.1.3"
+  }
+}
