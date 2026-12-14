@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+cache/
+*.onnx
+*.pth
+*.tgz
+*.trace.json
